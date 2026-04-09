@@ -1,4 +1,5 @@
 # ninja log v6
+<<<<<<< HEAD
 5	576	7935416122053052	ii6666_autogen/timestamp	4cbeff98b595e4e9
 5	576	7935416122053052	ii6666_autogen/mocs_compilation.cpp	4cbeff98b595e4e9
 5	576	7935416122053052	C:/Users/STEM_5/Documents/ii6666/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/ii6666_autogen/timestamp	4cbeff98b595e4e9
@@ -7,3 +8,20 @@
 591	3275	7935416122743148	CMakeFiles/ii6666.dir/mainwindow.cpp.obj	7245c2856a95b87c
 587	3370	7935416122697738	CMakeFiles/ii6666.dir/main.cpp.obj	91f595b147d4072b
 3370	3559	7935416150542688	ii6666.exe	694f8d7af227af64
+=======
+7	843	7935434207563238	pr2_autogen/timestamp	f78797fbb85ccd19
+7	843	7935434207563238	pr2_autogen/mocs_compilation.cpp	f78797fbb85ccd19
+7	843	7935434207563238	C:/Users/STEM_5/Documents/pr2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/pr2_autogen/timestamp	f78797fbb85ccd19
+7	843	7935434207563238	C:/Users/STEM_5/Documents/pr2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/pr2_autogen/mocs_compilation.cpp	f78797fbb85ccd19
+853	3908	7935434208343266	CMakeFiles/pr2.dir/pr2_autogen/mocs_compilation.cpp.obj	6da064915ab721d7
+862	4011	7935434208472184	CMakeFiles/pr2.dir/mainwindow.cpp.obj	404f5b20ea485b6c
+857	4641	7935434208424745	CMakeFiles/pr2.dir/main.cpp.obj	2597998c1b77c605
+4642	4933	7935434246265378	pr2.exe	2f04b49b6b931a09
+24	707	7935435010086980	pr2_autogen/timestamp	f78797fbb85ccd19
+24	707	7935435010086980	pr2_autogen/mocs_compilation.cpp	f78797fbb85ccd19
+24	707	7935435010086980	C:/Users/STEM_5/Documents/pr2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/pr2_autogen/timestamp	f78797fbb85ccd19
+24	707	7935435010086980	C:/Users/STEM_5/Documents/pr2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/pr2_autogen/mocs_compilation.cpp	f78797fbb85ccd19
+714	3289	7935435016974404	CMakeFiles/pr2.dir/mainwindow.cpp.obj	404f5b20ea485b6c
+708	3740	7935435016934396	CMakeFiles/pr2.dir/main.cpp.obj	2597998c1b77c605
+3741	3985	7935435047258159	pr2.exe	2f04b49b6b931a09
+>>>>>>> 66c7398 (Initial commit)

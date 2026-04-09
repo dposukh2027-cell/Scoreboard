@@ -35,7 +35,11 @@ set(__QT_DEPLOY_SYSTEM_NAME "Windows")
 set(__QT_DEPLOY_SHARED_LIBRARY_SUFFIX ".dll")
 set(__QT_DEPLOY_IS_SHARED_LIBS_BUILD "ON")
 set(__QT_DEPLOY_TOOL "C:/Qt/6.10.2/mingw_64/bin/windeployqt.exe")
+<<<<<<< HEAD
 set(__QT_DEPLOY_IMPL_DIR "C:/Users/STEM_5/Documents/ii6666/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt")
+=======
+set(__QT_DEPLOY_IMPL_DIR "C:/Users/STEM_5/Documents/pr2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt")
+>>>>>>> 66c7398 (Initial commit)
 set(__QT_DEPLOY_VERBOSE "")
 set(__QT_CMAKE_EXPORT_NAMESPACE "Qt6")
 set(__QT_LIBINFIX "")
@@ -60,7 +64,11 @@ set(__QT_DEPLOY_QT_DEBUG_POSTFIX "")
 
 # Define the CMake commands to be made available during deployment.
 set(__qt_deploy_support_files
+<<<<<<< HEAD
     "C:/Users/STEM_5/Documents/ii6666/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/QtDeployTargets.cmake"
+=======
+    "C:/Users/STEM_5/Documents/pr2/build/Desktop_Qt_6_10_2_MinGW_64_bit-Debug/.qt/QtDeployTargets.cmake"
+>>>>>>> 66c7398 (Initial commit)
     "C:/Qt/6.10.2/mingw_64/lib/cmake/Qt6Core/Qt6CoreDeploySupport.cmake"
 )
 foreach(__qt_deploy_support_file IN LISTS __qt_deploy_support_files)
